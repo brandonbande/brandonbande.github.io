@@ -25,7 +25,7 @@ REQUIRED = {
     "sections/04-standing": ["id", "number", "heading", "bioRef", "timeline"],
     "sections/05-building": ["id", "number", "heading", "product", "stages"],
     "sections/06-exploring": ["id", "number", "heading", "projects"],
-    "sections/07-writing": ["id", "number", "heading", "featured", "articles"],
+    "sections/07-writing": ["id", "number", "heading", "intro"],
     "sections/08-contact": ["id", "number", "heading", "headline", "forms"],
 }
 

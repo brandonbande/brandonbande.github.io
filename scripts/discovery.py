@@ -93,8 +93,8 @@ def home_graph(content, faq_items, lastmod):
                              "description": proj["description"], "genre": proj["category"],
                              "creativeWorkStatus": proj.get("statusLabel"), "creator": creators}))
     writing = content.objects.get("sections/07-writing")
-    if writing:
-        posts = [writing["featured"]] + writing["articles"]
+    posts = _writing_posts(writing)
+    if posts:
         graph.append({"@type": "ItemList", "@id": f"{base}/#writing", "name": writing["heading"],
                       "itemListElement": [
                           {"@type": "ListItem", "position": i, "item": _clean({
@@ -106,6 +106,13 @@ def home_graph(content, faq_items, lastmod):
             {"@type": "Question", "name": i["question"], "acceptedAnswer": {"@type": "Answer", "text": i["answer"]}}
             for i in faq_items]})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
+
+
+def _writing_posts(writing):
+    """Featured article plus the list; empty while the Writing section shows its coming-soon note."""
+    if not writing:
+        return []
+    return ([writing["featured"]] if writing.get("featured") else []) + list(writing.get("articles") or [])
 
 
 def page_graph(content, url, name, crumbs):
@@ -140,10 +147,12 @@ def llms_txt(content, faq_items, oa_pieces):
         status = f" Status: {proj['statusLabel']}." if proj.get("statusLabel") else " Status: exploration."
         lines.append(f"- {proj['name']}: {proj['description']}{status} {collab} [{base}/#exploring]".replace("  ", " "))
     writing = content.objects.get("sections/07-writing")
-    if writing:
+    posts = _writing_posts(writing)
+    if posts:
         lines += ["", "## Writing", "", writing["intro"], ""]
-        lines += [f"- [{a['title']}]({a['url']}) ({a['date']})" for a in [writing["featured"]] + writing["articles"]]
-        lines.append(f"- [All articles]({writing['allUrl']})")
+        lines += [f"- [{a['title']}]({a['url']}) ({a['date']})" for a in posts]
+        if writing.get("allUrl"):
+            lines.append(f"- [All articles]({writing['allUrl']})")
     if faq_items:
         lines += ["", "## Quick answers", ""]
         lines += [f"- {i['question']} {i['answer']}" for i in faq_items]

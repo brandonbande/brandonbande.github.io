@@ -505,7 +505,11 @@ class Sections:
     # ------------------------------------------------------------------ writing
     def writing(self, s):
         ui = self.ui["writing"]
-        ft = s["featured"]
+        ft = s.get("featured")
+        if not ft and not s.get("articles"):
+            body = f"""<p class="lead writing-intro">{esc(s["intro"])}</p>
+<p class="writing-soon mono">{esc(s["comingSoon"])}</p>"""
+            return self.r.section(s, body)
         excerpt = "".join(f"<p>{esc(p)}</p>" for p in ft["excerpt"])
         when = lambda d: f'<time datetime="{attr(d)}">{esc(date.fromisoformat(d).strftime("%-d %b %Y"))}</time>'
         featured = f"""<article class="post-card" data-reveal>
