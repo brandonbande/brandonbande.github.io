@@ -56,6 +56,7 @@ TEMPLATE_PLACEHOLDERS = (
 
 
 PUBLISHED = []  # [(url, title)] of the last build(), for llms.txt
+LATEST = []     # newest-first post dicts of the last build(), for the homepage Writing section
 
 
 class BuildError(Exception):
@@ -822,6 +823,7 @@ def build(out=DEFAULT_OUT, src=DEFAULT_SRC, today=None, draft=True, shell=None):
     cfg["shell"] = (shell or default_shell)(bool(posts))
     if not posts:
         PUBLISHED.clear()
+        LATEST.clear()
         print("  note   Open Analytics Work: no published pieces; section not built "
               "(the homepage must not link to it).")
         return []
@@ -843,6 +845,7 @@ def build(out=DEFAULT_OUT, src=DEFAULT_SRC, today=None, draft=True, shell=None):
     (target / "feed.xml").write_text(build_feed(posts, cfg), encoding="utf-8")
     print(f"  built  {SECTION_DIR}/feed.xml")
     PUBLISHED[:] = [(p["url"], p["title"]) for p in newest_first if not p["external_canonical"]]
+    LATEST[:] = newest_first
     newest = max(p["updated"] for p in posts).isoformat()
     rows = [(cfg["site"] + page_path(cfg, n), newest) for n in range(1, len(chunks) + 1)]
     rows += [(p["url"], p["updated"].isoformat()) for p in newest_first if not p["external_canonical"]]

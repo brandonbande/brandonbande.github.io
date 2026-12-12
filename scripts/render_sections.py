@@ -511,7 +511,7 @@ class Sections:
 <p class="writing-soon mono">{esc(s["comingSoon"])}</p>"""
             return self.r.section(s, body)
         excerpt = "".join(f"<p>{esc(p)}</p>" for p in ft["excerpt"])
-        when = lambda d: f'<time datetime="{attr(d)}">{esc(date.fromisoformat(d).strftime("%-d %b %Y"))}</time>'
+        when = lambda d: f'<time datetime="{attr(d)}">{esc((lambda x: f"{x.day} {x:%b %Y}")(date.fromisoformat(d)))}</time>'
         featured = f"""<article class="post-card" data-reveal>
   <p class="mono-heading">{esc(ui["latest"])}</p>
   <h3 class="post-title"><a href="{attr(ft["url"])}">{esc(ft["title"])}</a></h3>
@@ -522,9 +522,10 @@ class Sections:
 </article>"""
         items = "".join(f'<li><a href="{attr(a["url"])}">{esc(a["title"])}</a> <span class="meta mono">{when(a["date"])}</span></li>'
                         for a in s["articles"])
+        listed = f"""<h3 class="mono-heading">{esc(ui["more"])}</h3>
+  <ul class="link-list articles">{items}</ul>""" if items else ""
         more = f"""<div class="post-list" data-reveal>
-  <h3 class="mono-heading">{esc(ui["more"])}</h3>
-  <ul class="link-list articles">{items}</ul>
+  {listed}
   <p><a class="text-link" href="{attr(s["allUrl"])}">{esc(ui["all"])} →</a></p>
 </div>"""
         body = f"""<p class="lead writing-intro">{esc(s["intro"])}</p>

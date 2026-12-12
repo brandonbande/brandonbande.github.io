@@ -137,6 +137,17 @@ def main(argv=None):
     except open_analytics.BuildError as e:
         fail("Open Analytics Work", [str(e)])
 
+    # 4b. Homepage Writing section: newest piece featured, the next two listed
+    if open_analytics.LATEST:
+        writing = content["sections/07-writing"]
+        newest, *rest = open_analytics.LATEST
+        writing["featured"] = {"title": newest["title"], "url": newest["url"], "date": newest["date"].isoformat(),
+                               "readingMinutes": newest["words"] // 200 + 1, "summary": newest["summary"],
+                               "excerpt": [newest["description"]]}
+        writing["articles"] = [{"title": p["title"], "url": p["url"], "date": p["date"].isoformat(),
+                                "summary": p["summary"]} for p in rest[:2]]
+        writing["allUrl"] = content.site["sections"]["openAnalytics"]["path"]
+
     # 5. Pages
     renderer = Renderer(content, release=args.release, oa_published=bool(oa_rows), today=today, lastmod=lastmod)
     try:
