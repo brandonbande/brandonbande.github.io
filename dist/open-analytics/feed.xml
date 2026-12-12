@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Open Analytics Work: Brandon T. Bande</title>
+    <link>https://brandonbande.co.zw/open-analytics/</link>
+    <description>Open analytics work by Brandon T. Bande: questions about organisations, labour markets, technology and Africa, answered with real data, transparent methods and reproducible findings.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://brandonbande.co.zw/open-analytics/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What Does a Business Analyst Do? Systems Thinking and Why Your Project Needs Both</title>
+      <link>https://brandonbande.co.zw/open-analytics/what-does-a-business-analyst-do/</link>
+      <guid isPermaLink="true">https://brandonbande.co.zw/open-analytics/what-does-a-business-analyst-do/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What a business analyst does, what systems thinking means, and why getting requirements right saves time, money and effort on every project.</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;In short:&lt;/strong&gt; A business analyst turns stakeholder needs into clear requirements that developers can build. A systems thinker makes sure that solution fits the wider organisation and lasts. Together they cut rework, control costs and deliver solutions that solve the real problem.&lt;/p&gt;&lt;h2&gt;Key findings&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;A business analyst is a translator: they turn what stakeholders need into requirements that developers can build.&lt;/li&gt;&lt;li&gt;Good business analysis follows four steps: listen to the problem, investigate it, design the solution, and deliver it.&lt;/li&gt;&lt;li&gt;Systems thinking designs solutions that fit the whole organisation and its long-term plans, not just the immediate problem.&lt;/li&gt;&lt;li&gt;Getting requirements right at the start saves time, cost and effort later. PMI found that 47% of unsuccessful projects miss their goals because of poor requirements management.&lt;/li&gt;&lt;li&gt;Large IT projects run 45% over budget on average and deliver 56% less value than predicted, according to McKinsey and the University of Oxford.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Hi there, stakeholder.&lt;/p&gt;
+&lt;p&gt;My name is Brandon Tinotenda Bande. I am a business analyst and a systems thinker. In this article I explain what a business analyst does, what systems thinking is, and why your project or organisation needs both.&lt;/p&gt;
+&lt;h2 id="what-is-a-business-analyst"&gt;What is a business analyst?&lt;/h2&gt;
+&lt;p&gt;Think of a translator. That is the whole job. A business analyst takes the needs of stakeholders and translates them into requirements for developers, so that the team builds a solution that solves the stakeholders' real problem. I do this in four steps.&lt;/p&gt;
+&lt;h3 id="1-listen-to-the-problem"&gt;1. Listen to the problem&lt;/h3&gt;
+&lt;p&gt;Every system or product, in tech or beyond it, exists to serve a purpose. When that purpose is not met, problems appear, and they come in many forms. People who come to me usually have an idea of what they want and how they think it should be solved. At this stage my job is to listen.&lt;/p&gt;
+&lt;h3 id="2-investigate-the-problem"&gt;2. Investigate the problem&lt;/h3&gt;
+&lt;p&gt;Next, I look at what is expected, how deep the problem goes, and who it affects. I look for data that shows the problem exists and can be solved, study how things work today, and compare them with industry standards. By the end of this stage I understand what serves the business, what is getting in the way, and I propose a work plan. Nothing moves forward without your approval, and I go back to the drawing board as many times as I need to.&lt;/p&gt;
+&lt;h3 id="3-design-the-solution"&gt;3. Design the solution&lt;/h3&gt;
+&lt;p&gt;Hiring me is not about passing messages along. I consult and advise on how to solve your problems. Depending on the context, I prioritise long-term solutions that do not disrupt your operations. In some cases I design next-generation solutions that prepare you for the next wave of technology.&lt;/p&gt;
+&lt;h3 id="4-deliver-the-solution"&gt;4. Deliver the solution&lt;/h3&gt;
+&lt;p&gt;I work with your in-house team, or with my own team, to deliver the solution we agreed on. Delivery is iterative, so you get regular updates on status and progress, from project kickoff to the final handover of a solution that fits your organisation.&lt;/p&gt;
+&lt;h2 id="what-is-a-systems-thinker"&gt;What is a systems thinker?&lt;/h2&gt;
+&lt;p&gt;Systems thinking is the practice of designing holistic solutions that fit into a larger ecosystem or a long-term timeline. A systems thinker treats each component as a piece of a puzzle. The design balances three things: alignment with business objectives, the wellbeing of the people who use it, and keeping costs low while maximising impact.&lt;/p&gt;
+&lt;h2 id="who-needs-both"&gt;Who needs both?&lt;/h2&gt;
+&lt;p&gt;A stitch in time saves nine. Understanding business requirements clearly from the start saves the time, cost and effort of building the wrong solution. In a survey of more than 2,000 project practitioners and business analysts, PMI estimated that 5.1% of every dollar spent on projects is wasted because of poor requirements management (&lt;a href="https://www.pmi.org/learning/thought-leadership/pulse/core-competency-project-program-success"&gt;PMI, 2014&lt;/a&gt;). Whether you are an individual or an organisation, I help you get the most from your resources without stretching your budget. I also help freelancers communicate better with their clients and deliver excellent work.&lt;/p&gt;
+&lt;h2 id="why-you-need-one"&gt;Why you need one&lt;/h2&gt;
+&lt;p&gt;Most failed projects do not fail because the developers could not code. They fail because the team built the wrong thing: requirements were vague, stakeholders were not heard, or the solution did not fit how the business actually works.&lt;/p&gt;
+&lt;p&gt;The numbers back this up:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Only 31% of software projects were rated successful in the Standish Group's CHAOS 2020 report (&lt;a href="https://queue.acm.org/detail.cfm?id=3687999"&gt;ACM Queue&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;Nearly half (47%) of unsuccessful projects fail to meet their goals because of inaccurate requirements management (&lt;a href="https://www.pmi.org/learning/thought-leadership/pulse/core-competency-project-program-success"&gt;PMI, 2014&lt;/a&gt;).&lt;/li&gt;&lt;li&gt;In a study of more than 5,400 IT projects, large projects ran 45% over budget and 7% over schedule on average, and delivered 56% less value than predicted (&lt;a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"&gt;McKinsey and University of Oxford&lt;/a&gt;).&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;A business analyst closes that gap by making sure everyone agrees on the problem before money is spent solving it. A systems thinker makes sure the solution still works when your business grows, your team changes, or new technology arrives.&lt;/p&gt;
+&lt;p&gt;With both, you get a solution that solves today's problem without creating tomorrow's.&lt;/p&gt;
+&lt;p&gt;The question is not whether you can afford a business analyst. It is whether you can afford to build the wrong solution. If you have a problem worth solving, let's talk.&lt;/p&gt;
+&lt;h2 id="sources"&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Project Management Institute (2014). &lt;a href="https://www.pmi.org/learning/thought-leadership/pulse/core-competency-project-program-success"&gt;Requirements Management: A Core Competency for Project and Program Success&lt;/a&gt;. Pulse of the Profession in-depth report.&lt;/li&gt;&lt;li&gt;Bloch, M., Blumberg, S. and Laartz, J. (2012). &lt;a href="https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"&gt;Delivering large-scale IT projects on time, on budget, and on value&lt;/a&gt;. McKinsey &amp;amp; Company, with the University of Oxford.&lt;/li&gt;&lt;li&gt;Standish Group (2020). CHAOS 2020: Beyond Infinity, as cited in &lt;a href="https://queue.acm.org/detail.cfm?id=3687999"&gt;ACM Queue&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</content:encoded>
+      <category>business-analysis</category>
+      <category>digital-transformation</category>
+    </item>
+  </channel>
+</rss>

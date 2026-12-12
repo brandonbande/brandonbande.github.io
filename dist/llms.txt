@@ -1,0 +1,55 @@
+# Brandon T. Bande
+
+> Brandon T. Bande is a Zimbabwean Business Analyst, AI builder and technology advocate. He works with organisations on digital transformation, business planning and re-engineering, and AI training, and speaks at conferences and events about AI, open-weight models, AI agents and African technology.
+
+Brandon T. Bande: Systems Thinker, AI Builder, Business Analyst.
+
+## Services for organisations
+
+- Digital Transformation Consultancy: Help organisations assess existing operations, identify digital opportunities and develop practical transformation roadmaps.
+- Business Planning & Re-engineering: Help organisations develop plans, analyse processes, redesign workflows and align operations with strategic objectives.
+- AI Training: Equip teams and organisations with practical knowledge of AI, responsible adoption and opportunities for integrating AI into everyday work.
+- [Enquire about a business challenge](https://brandonbande.co.zw/?for=business#contact)
+
+## Speaking
+
+Themes: AI and the Agentic Era; Building with open-weight AI; AI agents and autonomous systems; The future of African technology; AI, inclusion and digital sovereignty; Developer ecosystems and innovation; People, technology and impact.
+Formats: Conference keynotes and talks; Technical sessions; Workshops; Panel discussions; Facilitation and community engagements.
+- [Invite Brandon T. Bande to speak](https://brandonbande.co.zw/?for=events#contact)
+
+## Projects
+
+- StudyBuddy (Launching Q1 2027): Flagship learning product in development. [https://brandonbande.co.zw/#building]
+- Fung.ai: Exploring locally deployed AI systems, data residency, private enterprise knowledge and intelligent workflows. Status: exploration. [https://brandonbande.co.zw/#exploring]
+- Vision-SL: Exploring accessible sign language learning through computer vision and offline-first desktop applications. Status: exploration. In collaboration with Felicia Chuma. [https://brandonbande.co.zw/#exploring]
+
+## Writing
+
+I write about building practical AI on a budget, data sovereignty, developer communities and Zimbabwe's technology scene, mostly from projects I am working on.
+
+- [What Does a Business Analyst Do? Systems Thinking and Why Your Project Needs Both](https://brandonbande.co.zw/open-analytics/what-does-a-business-analyst-do/) (2026-12-12)
+- [All articles](/open-analytics/)
+
+## Quick answers
+
+- How does Brandon T. Bande help organisations in Zimbabwe adopt and implement artificial intelligence (AI)? Brandon helps organisations identify practical AI opportunities, develop adoption strategies and integrate AI into existing business operations. His work includes AI agents, workflow automation, open-weight models, enterprise AI integration and responsible AI adoption, with consideration for data privacy, infrastructure and organisational readiness.
+- How does Brandon T. Bande help businesses achieve digital transformation in Zimbabwe? Brandon helps organisations rethink their operations through business analysis, systems thinking and technology strategy. He assesses existing processes and information systems, identifies digital transformation opportunities, develops requirements and supports the design of practical technology solutions that improve organisational efficiency and decision-making.
+- How does Brandon T. Bande help organisations improve business processes and operational efficiency? Brandon applies systems thinking and business process re-engineering to understand how people, processes, information and technology interact. He identifies operational bottlenecks, analyses workflows, documents business requirements and recommends improvements that help organisations operate more effectively and prepare for sustainable digital transformation.
+- How does Brandon T. Bande help businesses and professionals develop practical AI skills in Zimbabwe? Brandon delivers AI training, corporate workshops and technical sessions covering generative AI, AI agents, automation, open-weight models, AI-assisted productivity and responsible AI adoption. He tailors training to executives, business teams, technical professionals and entrepreneurs, focusing on practical applications that participants can apply in their work.
+- Who is Brandon T. Bande? Brandon T. Bande is a Zimbabwean Business Analyst, AI builder and technology advocate. He works across business systems, digital transformation and emerging technologies, and speaks at technology conferences and events.
+- How do I invite Brandon T. Bande to speak at an event? Use the speaking enquiry form on this page. Share the event name, the date if known, the location or format, the type of engagement and a short brief.
+
+## Open Analytics Work
+
+- [Open Analytics Work](https://brandonbande.co.zw/open-analytics/): Open analytics work by Brandon T. Bande: questions about organisations, labour markets, technology and Africa, answered with real data, transparent methods and reproducible findings.
+- [What Does a Business Analyst Do? Systems Thinking and Why Your Project Needs Both](https://brandonbande.co.zw/open-analytics/what-does-a-business-analyst-do/)
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/brandoebande/)
+- [Sessionize](https://sessionize.com/brandon-bande/)
+- [X](https://x.com/Rogue0015)
+- [GitHub](https://github.com/brandonbande)
+- [Writing (Rogue0015)](https://rogue0015.github.io/)
+- [Medium](https://medium.com/@brandonbande01)
+- [DEV Community](https://dev.to/rogue007)
