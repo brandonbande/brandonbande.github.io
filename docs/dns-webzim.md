@@ -63,7 +63,8 @@ Changes can take up to a few hours to spread across the internet.
 ```sh
 nslookup -type=AAAA brandonbande.co.zw 8.8.8.8     # should list the four 2606:50c0:... addresses
 nslookup -type=AAAA brandonbande.co.zw 1.1.1.1     # same, with no "timed out"
-curl -6 -I https://brandonbande.co.zw/robots.txt   # 200 over IPv6, if your network has IPv6
+curl.exe -6 -I https://brandonbande.co.zw/robots.txt   # 200 over IPv6, if your network has IPv6
+# In PowerShell, type curl.exe: plain "curl" runs a different PowerShell command.
 ```
 
 Then, in Google Search Console:
