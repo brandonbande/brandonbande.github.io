@@ -12,3 +12,5 @@ python3 scripts/build.py --release              # release build: fails on unappr
 python3 scripts/images.py                       # portrait variants + social card (needs Pillow)
 python3 -m http.server --directory dist 8000    # preview at http://localhost:8000
 ```
+
+DNS for the domain is hosted at WebZim: see [docs/dns-webzim.md](docs/dns-webzim.md).
